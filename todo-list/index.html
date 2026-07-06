@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To Do List</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Kalam:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mesa">
+        <div class="caderno">
+            <div class="espiral" aria-hidden="true">
+                <span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <div class="folha">
+                <div class="margem-vermelha" aria-hidden="true"></div>
+
+                <header class="cabecalho">
+                    <h1>To Do List</h1>
+                    <p class="subtitulo">anotações do dia</p>
+                    <p class="data" id="data-atual"></p>
+                </header>
+
+                <form id="form-todo" class="form-todo">
+                    <label for="input-todo" class="sr-only">Nova tarefa</label>
+                    <input
+                        type="text"
+                        id="input-todo"
+                        placeholder="escreva uma nova tarefa..."
+                        autocomplete="off"
+                        maxlength="200"
+                    >
+                    <button type="submit" title="Adicionar tarefa">+</button>
+                </form>
+
+                <div class="area-lista">
+                    <ul id="lista-todos" class="lista-todos"></ul>
+                </div>
+
+                <footer class="rodape">
+                    <span id="contador">0 tarefa(s) pendente(s)</span>
+                    <button type="button" id="btn-limpar" class="btn-limpar hidden">riscar concluídas</button>
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
